@@ -1,5 +1,5 @@
 # Introduction
-The project was inspired by the loss of most of the food in a freezer after the door was left ajar. If the freezer would have alerted the home occupants shortly after the door was left ajar a lot of expensive meat could have been saved. An online search for freezer over-temperature alarms uncovered some commercial products, but I wasn't satisfied with any of them. They appeared to either be of low quality or require some sort of subscription. I decided to make my own. I was already looking for a small project that involved both Simulink and Arduino. This was a good fit.   
+The project was inspired by the loss of most of the food in a freezer after the door was left ajar. If the freezer would have alerted the home occupants shortly after the door was left ajar a lot of expensive meat could have been saved. An online search for freezer over-temperature alarms uncovered some commercial products, but I wasn't satisfied with any of them. They appeared to either be of low quality or require some sort of subscription. I decided to make my own. I was already looking for a small hobby project that involved both Simulink and Arduino. This was a good fit.   
 
 # Materials
 * Arduino Uno with headers
@@ -21,3 +21,5 @@ The project was inspired by the loss of most of the food in a freezer after the 
 * Arduino Additional Sensors Library (DHT, LPS331) for Simulink [Library](https://www.mathworks.com/matlabcentral/fileexchange/62878-arduino-additional-sensors-library-dht-lps331)
 * Drill and bits
 
+# Assembly 
+Work in progress
